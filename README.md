@@ -18,6 +18,25 @@ Your own template tool for motion graphic clips. No credits, no API, no internet
    cd D:\motion-kit
    npm install
 
+## One-time setup (macOS and Linux)
+
+Install [Node.js LTS](https://nodejs.org/) and Git, then run these commands in Terminal:
+
+```sh
+git clone https://github.com/RamavathMalleshP/motion-kit.git
+cd motion-kit
+npm install
+node render.mjs list
+```
+
+Render a sample clip from the same folder:
+
+```sh
+node render.mjs render intro --title "Hello" --durationSec 2 --out out/hello.mp4
+```
+
+The sample is saved as `out/hello.mp4`. Use paths such as `out/my-intro.mp4` in place of the Windows paths in the examples below. The first template listing or render may download Remotion's browser if it is not already cached.
+
 ## Make clips
 List templates:
    node render.mjs list
