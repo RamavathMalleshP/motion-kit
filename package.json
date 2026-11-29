@@ -1,0 +1,29 @@
+{
+  "name": "motion-kit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:RamavathMalleshP/motion-kit",
+  "type": "module",
+  "description": "Own motion graphic template tool (intros, lower thirds, titles, outros, transitions, quotes). Free, local, unlimited.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "list": "node render.mjs list",
+    "render": "node render.mjs render"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/poppins": "^5.3.0",
+    "@remotion/bundler": "^4.0.546",
+    "@remotion/cli": "^4.0.546",
+    "@remotion/renderer": "^4.0.546",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.546"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}
