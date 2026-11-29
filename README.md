@@ -4,6 +4,11 @@ Open-source motion graphics templates for YouTubers: intros, lower thirds, title
 
 Contributions welcome: new templates, brand presets and bug fixes. Open an issue or a pull request.
 
+## Demo
+| Intro | Lower third (transparent) |
+|---|---|
+| ![Intro demo](docs/demo-intro.gif) | ![Lower third demo](docs/demo-lower-third.gif) |
+
 Your own template tool for motion graphic clips. No credits, no API, no internet needed to render.
 
 ## One-time setup (Windows)
