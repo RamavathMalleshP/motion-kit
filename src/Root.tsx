@@ -3,6 +3,7 @@ import {Composition} from "remotion";
 import {withFont} from "./localFonts";
 import {Intro} from "./templates/Intro";
 import {LowerThird} from "./templates/LowerThird";
+import {SocialHandles} from "./templates/SocialHandles";
 import {TitleCard} from "./templates/TitleCard";
 import {Outro} from "./templates/Outro";
 import {Transition} from "./templates/Transition";
@@ -88,6 +89,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={4 * FPS}
       calculateMetadata={meta(4)}
       defaultProps={{brand: "calm-fortress", label: "PART 1", title: "Control what you can"}}
+    />
+    <Composition
+      id="social-handles"
+      component={withFont(SocialHandles as React.FC<any>)}
+      width={W}
+      height={H}
+      fps={FPS}
+      durationInFrames={5 * FPS}
+      calculateMetadata={meta(5)}
+      defaultProps={{brand: "mind-measured"}}
     />
     <Composition
       id="outro"
