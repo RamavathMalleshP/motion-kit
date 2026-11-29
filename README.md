@@ -49,6 +49,7 @@ Normal clips are 1920x1080 30fps MP4. `--transparent` makes a .webm with alpha.
 ## More templates
    node render.mjs render subscribe-button --brand calm-fortress --transparent
    node render.mjs render counter --from 0 --to 100000 --suffix "+" --label "Views"
+   node render.mjs render countdown --from 5 --label "Starting soon" --brand mind-measured --accent "#4fd1c5" --durationSec 6
    node render.mjs render bar-chart --title "Hours per day" --items "Sleep:8,Work:9,Screen:6,Play:2"
    node render.mjs render chat-messages --messages "Hey, free today?|>Yes, what is up?|Need a website"
    node render.mjs render logo-reveal --name "Deccan Web Studio" --tagline "Websites and extensions" --logoSrc C:\path\logo.png

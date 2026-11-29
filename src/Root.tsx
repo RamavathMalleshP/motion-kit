@@ -9,6 +9,7 @@ import {Transition} from "./templates/Transition";
 import {QuoteCard} from "./templates/QuoteCard";
 import {SubscribeButton} from "./templates/SubscribeButton";
 import {Counter} from "./templates/Counter";
+import {Countdown} from "./templates/Countdown";
 import {BarChart} from "./templates/BarChart";
 import {ChatMessages} from "./templates/ChatMessages";
 import {LogoReveal} from "./templates/LogoReveal";
@@ -128,6 +129,16 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={4 * FPS}
       calculateMetadata={meta(4)}
       defaultProps={{brand: "calm-fortress", label: "Subscribe", doneLabel: "Subscribed"}}
+    />
+    <Composition
+      id="countdown"
+      component={withFont(Countdown as React.FC<any>)}
+      width={W}
+      height={H}
+      fps={FPS}
+      durationInFrames={6 * FPS}
+      calculateMetadata={meta(6)}
+      defaultProps={{brand: "mind-measured", from: 5, label: "Starting soon"}}
     />
     <Composition
       id="counter"
