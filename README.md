@@ -52,6 +52,7 @@ Normal clips are 1920x1080 30fps MP4. `--transparent` makes a .webm with alpha.
    node render.mjs render bar-chart --title "Hours per day" --items "Sleep:8,Work:9,Screen:6,Play:2"
    node render.mjs render chat-messages --messages "Hey, free today?|>Yes, what is up?|Need a website"
    node render.mjs render logo-reveal --name "Deccan Web Studio" --tagline "Websites and extensions" --logoSrc C:\path\logo.png
+   node render.mjs render social-handles --youtube "@yourchannel" --instagram "@yourhandle" --x "@yourhandle" --website "example.com" --brand mind-measured --transparent
 In chat-messages, start a message with > to make it yours (right side).
 
 
