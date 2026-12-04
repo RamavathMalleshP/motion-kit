@@ -67,7 +67,7 @@ Fonts stay on your PC. They are not part of this zip.
 
 
 ## Use your own images as backgrounds (e.g. gradients from the VES pack)
-Images stay on your PC. They are not part of this zip.
+Local media supplied to `*Src` options is copied into `public/_user/` for rendering. Keep that folder out of commits if it contains personal or client assets.
    node render.mjs render title-card --title "Hello" --bgSrc "D:\\Skills\\VES\\...\\00. Gradients Library\\50 Shades of Grey [ Free Starter Pack ].png"
 Works on every template except when you use --transparent. PNG, JPG, WebP.
 
